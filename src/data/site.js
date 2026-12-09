@@ -4,8 +4,8 @@ export const business = {
   phone: '+32 485 74 61 25',
   phoneHref: 'tel:+32485746125',
   whatsapp: 'https://wa.me/32485746125',
-  email: 'Karimelkadiri112@gmail.com',
-  emailHref: 'mailto:Karimelkadiri112@gmail.com',
+  email: 'sougmahouse@hotmail.com',
+  emailHref: 'mailto:sougmahouse@hotmail.com',
   location: 'Bruxelles et ses environs, Belgique',
   video: 'https://www.youtube.com/embed/z2AvrU8UVuE',
   // ⚠ À RENSEIGNER : identifiant Formspree réel (la fin de https://formspree.io/f/XXXXXXXX).
