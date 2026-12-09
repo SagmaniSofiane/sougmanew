@@ -1,0 +1,19 @@
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;border-radius:999px;border:1.5px solid transparent;font:600 1rem var(--display);letter-spacing:-.005em;text-decoration:none;cursor:pointer;min-height:48px;padding:.7rem 1.5rem;position:relative;overflow:hidden;isolation:isolate;transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s,background-color .3s,color .3s,border-color .3s}
+.btn--lg{min-height:56px;padding:.9rem 1.9rem}
+.btn--sm{min-height:44px;padding:.5rem 1.2rem;font-size:.95rem}
+.btn__icon{flex:none;font-size:1.1em;transition:transform .3s}
+.btn:hover{transform:translateY(-2px)}
+.btn:hover .btn__icon{transform:scale(1.15) rotate(-6deg)}
+.btn:active{transform:translateY(0)}
+.btn:disabled{opacity:.6;cursor:progress;transform:none}
+/* reflet qui traverse le bouton au survol */
+.btn::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.22) 50%,transparent 65%);transform:translateX(-120%);transition:transform .7s}
+.btn:hover::after{transform:translateX(120%)}
+.btn--primary{background:var(--emerald);color:#fff}
+.btn--primary:hover{background:var(--emerald-600);box-shadow:0 10px 24px -8px rgba(8,127,107,.55)}
+.btn--ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.btn--ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.btn--outline{background:transparent;color:var(--navy);border-color:var(--navy)}
+.btn--outline:hover{background:var(--navy);color:#fff}
+.btn--light{background:#fff;color:var(--navy)}
+.btn--light:hover{box-shadow:0 10px 24px -10px rgba(0,0,0,.4)}

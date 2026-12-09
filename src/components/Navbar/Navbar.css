@@ -1,0 +1,22 @@
+.nav{position:fixed;inset:0 0 auto 0;z-index:100;color:#fff;transition:background-color .35s,box-shadow .35s,color .35s}
+.nav.is-scrolled{background:rgba(247,246,240,.92);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line);color:var(--navy)}
+.nav.is-open{color:#fff;background:transparent;box-shadow:none;backdrop-filter:none}
+.nav__bar{height:var(--nav-h);display:flex;align-items:center;justify-content:space-between;position:relative;z-index:2}
+.nav__brand{display:inline-flex;min-height:44px;align-items:center;text-decoration:none}
+.nav__panel{display:flex;align-items:center;gap:2rem}
+.nav__panel ul{display:flex;gap:1.9rem;list-style:none;margin:0;padding:0}
+.nav__panel li a{position:relative;display:inline-block;padding:.5rem 0;font-weight:500;text-decoration:none}
+.nav__panel li a::after{content:"";position:absolute;left:0;right:0;bottom:.15rem;height:2px;border-radius:2px;background:var(--emerald-300);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.nav.is-scrolled .nav__panel li a::after{background:var(--emerald)}
+.nav__panel li a:hover::after,.nav__panel li a.is-active::after{transform:scaleX(1)}
+.nav__toggle{display:none;width:48px;height:48px;margin-right:-.6rem;background:none;border:0;color:inherit;font-size:1.35rem;cursor:pointer;place-items:center}
+@media (max-width:900px){
+  .nav__toggle{display:grid}
+  .nav__panel{position:fixed;inset:0;z-index:-1;background:var(--navy-900);flex-direction:column;align-items:stretch;justify-content:center;gap:2rem;padding:calc(var(--nav-h) + 1rem) 1.75rem 2rem;opacity:0;visibility:hidden;transform:translateY(-12px);transition:opacity .35s,transform .35s,visibility .35s}
+  .nav.is-open .nav__panel{opacity:1;visibility:visible;transform:none}
+  .nav__panel ul{flex-direction:column;gap:0}
+  .nav__panel li a{display:block;padding:1rem 0;font:600 1.6rem var(--display);border-bottom:1px solid rgba(255,255,255,.12)}
+  .nav__panel li a::after{display:none}
+  .nav__panel li a.is-active{color:var(--emerald-300)}
+  .nav__cta{width:100%}
+}

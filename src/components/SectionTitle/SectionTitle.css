@@ -1,0 +1,7 @@
+.stitle{margin-bottom:clamp(2rem,5vw,3.2rem)}
+.stitle p{color:var(--ink-soft);font-size:1.1rem}
+.stitle--dark h2{color:var(--navy)}
+.stitle--light h2{color:#fff}
+.stitle--light p{color:#C4D6E3}
+.stitle--center{text-align:center}
+.stitle--center p{margin-inline:auto}

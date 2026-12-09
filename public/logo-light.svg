@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 52" role="img" aria-label="VIDE MAISON SOUGMAHOUSE">
+<g transform="translate(2 2)">
+<path d="M7 25 24 10l17 15M12 21.5V37a2 2 0 0 0 2 2h20a2 2 0 0 0 2-2V21.5" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 20.5c.9 4.1 2.4 5.6 6.5 6.5-4.1.9-5.6 2.4-6.5 6.5-.9-4.1-2.4-5.6-6.5-6.5 4.1-.9 5.6-2.4 6.5-6.5z" fill="#087F6B"/><path d="M38 7c.4 1.9 1.1 2.6 3 3-1.9.4-2.6 1.1-3 3-.4-1.9-1.1-2.6-3-3 1.9-.4 2.6-1.1 3-3z" fill="#087F6B"/>
+</g>
+<text x="60" y="19" font-family="'Plus Jakarta Sans',Arial,sans-serif" font-size="10" font-weight="600" letter-spacing="3.4" fill="#FFFFFF">VIDE MAISON</text>
+<text x="59" y="43" font-family="'Plus Jakarta Sans',Arial,sans-serif" font-size="25" font-weight="800" letter-spacing=".4" fill="#FFFFFF">SOUGMAHOUSE</text></svg>

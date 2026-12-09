@@ -1,0 +1,25 @@
+:root{
+  --navy:#102A43; --navy-900:#0A1D30; --navy-700:#1B3F5E;
+  --emerald:#087F6B; --emerald-600:#066A59; --emerald-300:#5EDBC0;
+  --cream:#F7F6F0; --mint:#DDF3EE; --white:#fff;
+  --ink-soft:#4A6072; --line:rgba(16,42,67,.12);
+  --display:'Plus Jakarta Sans',system-ui,sans-serif;
+  --body:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --nav-h:76px; --radius:20px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) - 8px)}
+body{margin:0;font-family:var(--body);font-size:1.0625rem;line-height:1.65;color:var(--navy);background:var(--cream);overflow-x:hidden;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%;text-size-adjust:100%;font-synthesis:none}
+img,svg,iframe{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.1;letter-spacing:-.02em;margin:0 0 .55em;text-wrap:balance}
+h1{font-size:clamp(2.35rem,8.4vw,4.5rem)}
+h2{font-size:clamp(1.9rem,5vw,3rem)}
+h3{font-size:1.35rem;letter-spacing:-.015em}
+p{margin:0 0 1em;max-width:60ch}
+:focus-visible{outline:3px solid var(--emerald-300);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,100% - 2.5rem);margin-inline:auto}
+.section{padding:clamp(4rem,9vw,7.5rem) 0}
+.skip{position:absolute;left:-999px;top:0;background:var(--emerald);color:#fff;padding:.7rem 1rem;z-index:200}
+.skip:focus{left:0}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

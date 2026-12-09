@@ -1,0 +1,29 @@
+.contact{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;right:-20%;top:-30%;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(8,127,107,.4),transparent 65%);pointer-events:none}
+.contact__grid{position:relative;display:grid;gap:3rem;align-items:start}
+.contact__cards{list-style:none;margin:0 0 1.8rem;padding:0;display:grid;gap:.8rem}
+.ccard{display:flex;align-items:center;gap:1rem;padding:1rem 1.2rem;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);text-decoration:none;color:#fff;transition:background .3s,transform .3s,border-color .3s}
+a.ccard:hover{background:rgba(255,255,255,.12);border-color:var(--emerald-300);transform:translateX(4px)}
+.ccard__icon{flex:none;width:46px;height:46px;border-radius:14px;background:var(--emerald);display:grid;place-items:center;transition:transform .3s}
+a.ccard:hover .ccard__icon{transform:rotate(-8deg) scale(1.08)}
+.ccard__txt{display:grid;min-width:0}
+.ccard__txt small{color:#C4D6E3;font-size:.85rem}
+.ccard__txt strong{font:600 1.05rem var(--display);overflow-wrap:anywhere}
+.contact__actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.cform{background:var(--cream);color:var(--navy);border-radius:24px;padding:clamp(1.4rem,4vw,2.4rem);display:grid;gap:1.1rem;box-shadow:0 40px 70px -40px rgba(0,0,0,.6)}
+.cform__row{display:grid;gap:1.1rem}
+.field{display:grid;gap:.4rem}
+.field label{font:600 .95rem var(--display)}
+.field input,.field select,.field textarea{width:100%;font:inherit;color:var(--navy);padding:.85rem 1rem;border:1.5px solid #B8C6D1;border-radius:12px;background:#fff;transition:border-color .25s,box-shadow .25s}
+.field input:hover,.field select:hover,.field textarea:hover{border-color:var(--navy-700)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--emerald);box-shadow:0 0 0 4px rgba(8,127,107,.18)}
+.has-error input,.has-error select,.has-error textarea{border-color:#B3261E}
+.field__error{color:#B3261E;font-size:.9rem;font-weight:500}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.cform .btn{width:100%}
+.notice{margin:.2rem 0 0;padding:.9rem 1rem;border-radius:12px;font-weight:500;max-width:none}
+.notice--ok{background:var(--mint);color:#06594B}
+.notice--err{background:#FBE9E7;color:#8C1D18}
+.notice a{color:inherit;font-weight:600}
+@media (min-width:600px){.cform__row{grid-template-columns:1fr 1fr}}
+@media (min-width:960px){.contact__grid{grid-template-columns:.9fr 1.1fr;gap:5rem}}

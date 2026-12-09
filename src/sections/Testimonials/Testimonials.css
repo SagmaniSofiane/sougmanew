@@ -1,0 +1,44 @@
+.testi{position:relative;background:var(--navy);color:#fff;overflow:hidden}
+.testi::before{content:"";position:absolute;left:-15%;bottom:-35%;width:65%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(8,127,107,.38),transparent 65%);pointer-events:none}
+.testi::after{content:"";position:absolute;right:-6%;top:6%;width:min(26vw,260px);aspect-ratio:1;border-radius:50%;border:1.5px solid rgba(94,219,192,.22);pointer-events:none}
+.testi .wrap{position:relative;z-index:1}
+.testi .stitle{margin-bottom:1rem}
+.testi .stitle p{font-size:clamp(1.1rem,2.6vw,1.3rem);color:#fff;font-weight:500}
+.testi__support{text-wrap:balance;margin:0 auto clamp(2.4rem,6vw,3.6rem);text-align:center;color:#C4D6E3}
+.testi__grid{list-style:none;margin:0;padding:0;display:grid;gap:2rem}
+.testi__item{display:grid;gap:.4rem;justify-items:start}
+.tcard{display:block;width:100%;padding:0;text-align:left;font:inherit;color:inherit;cursor:pointer;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);overflow:hidden;transition:transform .45s cubic-bezier(.2,.7,.2,1),border-color .45s,box-shadow .45s}
+.tcard:hover{transform:translateY(-6px);border-color:var(--emerald-300);box-shadow:0 30px 50px -30px rgba(0,0,0,.7)}
+.tcard__media{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:linear-gradient(135deg,var(--navy-700),var(--emerald-600))}
+.tcard__media img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.tcard:hover .tcard__media img{transform:scale(1.07)}
+.tcard__media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,42,67,.05) 40%,rgba(16,42,67,.55))}
+.tcard__play{position:absolute;z-index:1;left:50%;top:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;background:var(--emerald);color:#fff;display:grid;place-items:center;font-size:1.25rem;padding-left:4px;box-shadow:0 0 0 8px rgba(255,255,255,.28),0 14px 30px -8px rgba(0,0,0,.6);transition:transform .4s cubic-bezier(.2,.7,.2,1),background .3s,box-shadow .4s}
+.tcard:hover .tcard__play{transform:scale(1.1);background:var(--emerald-600);box-shadow:0 0 0 12px rgba(255,255,255,.3),0 14px 30px -8px rgba(0,0,0,.6)}
+.tcard__body{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.1rem 1.3rem 1.2rem}
+.tcard__body strong{font:700 1.15rem var(--display);letter-spacing:-.01em}
+.tcard__body small{color:var(--emerald-300);font-weight:600;font-size:.92rem}
+.testi__yt{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding-inline:.3rem;color:#C4D6E3;font-weight:500;font-size:.95rem;text-decoration:none;transition:color .25s}
+.testi__yt svg{color:var(--emerald-300);font-size:1.15rem}
+.testi__yt:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+@media (min-width:640px){
+  .testi__grid{grid-template-columns:repeat(2,1fr)}
+  .testi__item:nth-child(3){grid-column:1/-1;justify-self:center;width:calc(50% - 1rem)}
+}
+@media (min-width:960px){
+  .testi__grid{grid-template-columns:repeat(3,1fr);gap:2rem}
+  .testi__item:nth-child(3){grid-column:auto;width:auto;justify-self:stretch}
+  .testi__item:nth-child(2){margin-top:2.2rem}
+}
+
+/* Modale vidéo */
+.vmodal{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:1rem;background:rgba(10,29,48,.94);animation:vm-in .3s ease}
+.vmodal__box{position:relative;width:min(100%,960px);display:grid;gap:.6rem}
+.vmodal__close{justify-self:end;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:var(--navy);font-size:1.1rem;display:grid;place-items:center;cursor:pointer;transition:background .25s,transform .25s}
+.vmodal__close:hover{background:var(--emerald-300);transform:scale(1.06)}
+.vmodal__player{aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 40px 80px -30px rgba(0,0,0,.8)}
+.vmodal__player iframe{width:100%;height:100%;border:0}
+.vmodal__yt{justify-self:center;display:inline-flex;align-items:center;gap:.5rem;min-height:44px;color:#C4D6E3;font-weight:500;text-decoration:none}
+.vmodal__yt svg{color:var(--emerald-300);font-size:1.2rem}
+.vmodal__yt:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+@keyframes vm-in{from{opacity:0}to{opacity:1}}

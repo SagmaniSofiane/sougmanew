@@ -1,0 +1,10 @@
+.footer{background:var(--navy-900);color:#C4D6E3;padding:clamp(3rem,7vw,5rem) 0 1.5rem;border-top:3px solid var(--emerald)}
+.footer__grid{display:grid;gap:2.5rem;margin-bottom:3rem}
+.footer__brand p{margin-top:1.2rem;max-width:36ch}
+.footer__title{font:600 1rem var(--display);letter-spacing:0;color:#fff;margin:0 0 .6rem}
+.footer a{display:flex;align-items:center;gap:.6rem;min-height:40px;width:fit-content;text-decoration:none;word-break:break-word;transition:color .25s,transform .25s}
+.footer a svg{color:var(--emerald-300);flex:none}
+.footer a:hover{color:#fff;transform:translateX(3px)}
+.footer__bottom{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;border-top:1px solid rgba(255,255,255,.12);padding-top:1.3rem}
+.footer .footer__top{font-weight:600;color:#fff}
+@media (min-width:800px){.footer__grid{grid-template-columns:1.5fr 1fr 1.3fr}}

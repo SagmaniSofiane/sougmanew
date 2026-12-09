@@ -1,0 +1,12 @@
+.logo{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--display);line-height:1}
+.logo--dark{color:var(--navy)}
+.logo--light{color:#fff}
+.logo__mark{width:40px;height:40px;flex:none;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.logo:hover .logo__mark{transform:rotate(-6deg) scale(1.05)}
+.logo__spark{fill:var(--emerald)}
+.logo--light .logo__spark{fill:var(--emerald-300)}
+.logo__text{display:grid;gap:.28rem}
+.logo__desc{font-size:.62rem;font-weight:600;letter-spacing:.3em;opacity:.8}
+.logo__name{font-size:1.3rem;font-weight:700;letter-spacing:.01em}
+/* Version compacte sur très petits écrans : le descripteur est masqué */
+@media (max-width:359px){.logo__desc{display:none}.logo__name{font-size:1.15rem}}
